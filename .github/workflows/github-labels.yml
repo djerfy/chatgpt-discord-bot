@@ -22,4 +22,4 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
       - name: Run labeler
-        uses: crazy-max/ghaction-github-labeler@v6
+        uses: crazy-max/ghaction-github-labeler@v7
